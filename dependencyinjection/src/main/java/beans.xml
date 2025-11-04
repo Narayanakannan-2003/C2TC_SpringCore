@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Setter Injection -->
+    <bean id="arun" class="com.tnsif.dependencyinjection.Student">
+        <property name="sid" value="21"/>
+        <property name="sname" value="Arun Kumar"/>
+        <property name="city" value="Coimbatore"/>
+    </bean>
+
+    <bean id="deepa" class="com.tnsif.dependencyinjection.Student">
+        <property name="sid" value="22"/>
+        <property name="sname" value="Deepa"/>
+        <property name="city" value="Madurai"/>
+    </bean>
+
+    <!-- Constructor Injection -->
+    <bean id="vignesh" class="com.tnsif.dependencyinjection.Student1">
+        <constructor-arg name="sid" value="23"/>
+        <constructor-arg name="sname" value="Vignesh"/>
+        <constructor-arg name="city" value="Tiruchirappalli"/>
+    </bean>
+
+    <bean id="meena" class="com.tnsif.dependencyinjection.Student1">
+        <constructor-arg name="sid" value="24"/>
+        <constructor-arg name="sname" value="Meena"/>
+        <constructor-arg name="city" value="Salem"/>
+    </bean>
+</beans>
+
+
